@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* leaflet css */
+@import "leaflet/dist/leaflet.css";
